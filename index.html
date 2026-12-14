@@ -9,7 +9,7 @@
   <link rel="icon" href="assets/jun.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="journey.css">
-  <link rel="stylesheet" href="music.css">
+  <link rel="stylesheet" href="music.css?v=2">
   <script src="projects.js?v=3" defer></script>
   <script src="landscape.js?v=2" defer></script>
   <script src="roles.js" defer></script>
@@ -18,7 +18,7 @@
   <script src="journey.js" defer></script>
   <script src="instrument-art.js" defer></script>
   <script src="assets/music-levels.js?v=2" defer></script>
-  <script src="music.js?v=3" defer></script>
+  <script src="music.js?v=4" defer></script>
   <script src="portfolio.js?v=3" defer></script>
 </head>
 <body>
@@ -105,8 +105,8 @@
       <div class="music-stage">
         <canvas id="music-sand" aria-hidden="true"></canvas>
         <div id="instruments">
-          <a href="https://www.youtube.com/watch?v=icDGuppXoi0" target="_blank" rel="noopener noreferrer" aria-label="Piano · Erlkönig · Kassia on YouTube (opens in a new tab)" title="Erlkönig · Kassia on YouTube"><svg aria-hidden="true"><use href="#play-piece"/></svg>Piano</a>
-          <a href="https://www.youtube.com/watch?v=Cz1e6jLYVVE" target="_blank" rel="noopener noreferrer" aria-label="Violin · Winter · Ray Chen with the Rockport Chamber Music Festival Orchestra on YouTube (opens in a new tab)" title="Winter · Ray Chen with the Rockport Chamber Music Festival Orchestra on YouTube"><svg aria-hidden="true"><use href="#play-piece"/></svg>Violin</a>
+          <button aria-label="Play Erlkönig on piano"><svg aria-hidden="true"><use href="#play-piece"/></svg>Piano</button>
+          <button aria-label="Play Winter on violin"><svg aria-hidden="true"><use href="#play-piece"/></svg>Violin</button>
         </div>
         <div id="music-player" hidden>
           <button id="music-toggle"><svg aria-hidden="true"><use href="#pause-piece"/></svg><span>Pause</span></button>
@@ -121,7 +121,6 @@
         </div>
       </div>
       <div class="music-foot">
-        <span>Listen on YouTube ↗</span>
         <div id="music-sources" hidden>
           <a id="music-credit" target="_blank" rel="noopener noreferrer"></a>
         </div>

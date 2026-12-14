@@ -11,13 +11,13 @@
 .music-stage{display:grid;position:relative;width:100%;isolation:isolate}
 #music-sand{width:100%;aspect-ratio:2.02;display:block;pointer-events:none;margin-bottom:var(--caption)}
 #music-player,#instruments{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
-#music-room :is(button,a){display:flex;align-items:center;justify-content:center;gap:.45em;color:var(--light);border-radius:1rem}
-#instruments :is(button,a),#music-room #music-toggle{font:400 clamp(1.25rem,1.7vw,1.85rem)/1.3 var(--serif);letter-spacing:-.02em;
+#music-room button{display:flex;align-items:center;justify-content:center;gap:.45em;color:var(--light);border-radius:1rem}
+#instruments button,#music-room #music-toggle{font:400 clamp(1.25rem,1.7vw,1.85rem)/1.3 var(--serif);letter-spacing:-.02em;
   display:flex;align-items:flex-end;padding-bottom:.5em;transition:color .22s,transform .35s var(--ease)}
-#music-room :is(button,a) svg{height:.68em;width:.68em;margin-bottom:.29em}
-#music-room :is(button,a):is(:hover,:focus-visible){color:var(--ink)}
+#music-room button svg{height:.68em;width:.68em;margin-bottom:.29em}
+#music-room button:is(:hover,:focus-visible){color:var(--ink)}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
-  #instruments :is(button,a):hover,#music-toggle:hover{transform:translateY(-3px)}
+  #instruments button:hover,#music-toggle:hover{transform:translateY(-3px)}
 }
 #music-player{grid-template-columns:36% 64%}
 #music-player:not([hidden]),#instruments:not([hidden]){animation:musicIn .5s .28s var(--ease) backwards}
@@ -63,7 +63,7 @@
   #track-info strong{font-size:1.45rem}
   #track-info span{font-size:.875rem}
   .music-time{gap:.5rem;font-size:.83rem}
-  #music-room #music-toggle,#instruments :is(button,a){font-size:1.19rem}
+  #music-room #music-toggle,#instruments button{font-size:1.19rem}
   #music-room #music-return{font-size:.91rem}
   .music-track{padding-top:0}
 }

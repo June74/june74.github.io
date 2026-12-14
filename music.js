@@ -202,7 +202,7 @@ function createMusicRoom(){
     }
   }
   buttons.forEach((button,i)=>{
-    if(button.matches('button'))button.onclick=()=>choose(i);
+    button.onclick=()=>choose(i);
     button.onpointerenter=()=>{hover=i;queue()};
     button.onpointerleave=()=>{hover=-1;queue()};
   });
