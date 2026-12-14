@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <title>Injun Lee — Software developer</title>
+  <meta name="description" content="Explore Injun Lee’s software projects, developer tools, and research in federated learning, from Doze and Dokkaebi to Windows dictation and SBSD.">
+  <link rel="icon" href="assets/jun.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="journey.css">
+  <link rel="stylesheet" href="music.css">
+  <script src="projects.js?v=3" defer></script>
+  <script src="landscape.js?v=2" defer></script>
+  <script src="roles.js" defer></script>
+  <script src="journey-data.js" defer></script>
+  <script src="journey-art.js" defer></script>
+  <script src="journey.js" defer></script>
+  <script src="instrument-art.js" defer></script>
+  <script src="assets/music-levels.js?v=2" defer></script>
+  <script src="music.js?v=3" defer></script>
+  <script src="portfolio.js?v=3" defer></script>
+</head>
+<body>
+  <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="profile" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.7 20c.7-3.5 3.2-5.5 7.3-5.5s6.6 2 7.3 5.5"/></symbol>
+    <symbol id="message" viewBox="0 0 24 24"><path d="M20.5 11.5c0 4.6-3.8 8.1-8.5 8.1-1.5 0-2.8-.3-4-.9l-5 1.5 1.6-4.5a7.8 7.8 0 0 1-1.1-4.2c0-4.4 3.9-8.1 8.5-8.1s8.5 3.7 8.5 8.1Z"/><path d="M8.4 11.6h.1m3.45 0h.1m3.45 0h.1" stroke-width="2.3"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.2 6.1 7.3 6a2.4 2.4 0 0 0 3 0l7.3-6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.2"/><path d="M15.8 5V4c0-1-.8-1.6-1.8-1.6H5c-1.2 0-2 .8-2 2V14c0 1 .8 1.8 1.8 1.8H5"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.8 4.8l1.5 1.5m11.4 11.4 1.5 1.5m0-14.4-1.5 1.5M6.3 17.7l-1.5 1.5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9.1 9.1 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="nav-projects" viewBox="0 0 24 24"><path d="m12 2.8 9.65 5L12 12.7 2.35 7.8 12 2.8Zm-9.5 9.35 9.5 4.9 9.5-4.9M2.5 16.5l9.5 4.9 9.5-4.9"/></symbol>
+    <symbol id="nav-skills" viewBox="0 0 24 24"><path d="m7.05 7.25-4.8 4.75 4.8 4.75m9.9-9.5 4.8 4.75-4.8 4.75M14 4.25l-4 15.5"/></symbol>
+    <symbol id="nav-journey" viewBox="0 0 24 24"><path d="M1.9 19.7 8.1 9.6l2.36 3.8L15 5.7l7.1 14H1.9ZM8.1 17.3l2.36-3.9M15 5.7V2.3l4 1.2-4 1.3"/></symbol>
+    <symbol id="back-icon" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+    <symbol id="forward-icon" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12m0-12L6 18"/></symbol>
+    <symbol id="play-piece" viewBox="0 0 24 24"><path d="M6 4.5L19 12L6 19.5Z" fill="currentColor"/></symbol>
+    <symbol id="pause-piece" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3.5"/></symbol>
+    <symbol id="notes" viewBox="0 0 24 24"><path d="M8 17V5l12-2v12M8 9l12-2"/><ellipse cx="5.3" cy="17.8" rx="2.7" ry="2.2"/><ellipse cx="17.3" cy="15.8" rx="2.7" ry="2.2"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="5" y="1.7" width="14" height="20.6" rx="7"/><path d="M12 6v4"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path d="M9 21.2c-5.4 1.6-5.2-2.6-7-3.1M15.4 22v-3.6c0-1-.3-1.7-.9-2.3 3.2-.3 6.4-1.5 6.4-7 0-1.5-.5-2.8-1.6-3.8.2-.4.7-1.9-.1-3.7 0 0-1.4-.4-4.2 1.6a14.4 14.4 0 0 0-6.1 0C6.2 1.3 4.7 1.6 4.7 1.6 4 3.3 4.4 4.9 4.6 5.3 3.6 6.4 3 7.7 3 9.1c0 5.5 3.2 6.6 6.5 7-.5.5-.9 1.4-.9 2.3V22"/></symbol>
+  </svg>
+  <div class="world" aria-hidden="true"><canvas id="haze"></canvas><canvas id="dunes"></canvas></div>
+  <header>
+    <div class="journey-only journey-title">
+      <a href="#home" aria-label="Injun Lee, home">Injun Lee</a>
+      <h1 id="journey-heading">My journey</h1>
+    </div>
+    <nav aria-label="Sections">
+      <a class="tool hint" href="#projects" aria-label="Projects"><svg aria-hidden="true"><use href="#nav-projects"/></svg></a>
+      <a class="tool hint" href="#skills" aria-label="Skills"><svg aria-hidden="true"><use href="#nav-skills"/></svg></a>
+      <a class="tool hint" href="#journey" aria-label="Journey"><svg aria-hidden="true"><use href="#nav-journey"/></svg></a>
+      <div class="commands" id="commands">
+        <a class="tool hint" aria-label="About me" id="profile-link" href="#about"><svg aria-hidden="true"><use href="#profile"/></svg></a>
+        <button class="tool hint" aria-label="Contact" aria-controls="links" aria-expanded="false" id="contact"><svg aria-hidden="true"><use href="#message"/></svg></button>
+        <div id="links" role="group" aria-label="Contact options" hidden>
+          <a class="tool" href="mailto:2006ijlee@gmail.com" aria-label="Send Injun an email" title="Email Injun"><svg aria-hidden="true"><use href="#mail"/></svg></a>
+          <button class="tool" id="copy-mail" aria-label="Copy email address" title="Copy email"><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <a class="tool" href="https://github.com/June74" target="_blank" rel="noopener noreferrer" aria-label="Injun on GitHub" title="GitHub"><svg aria-hidden="true"><use href="#github"/></svg></a>
+          <span id="email-text" role="status">2006ijlee@gmail.com</span>
+        </div>
+      </div>
+    </nav>
+    <button class="journey-only" id="view-toggle" aria-controls="journey-scroll">
+      <svg class="on-path" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.15M3 12h.15M3 19h.15"/></svg>
+      <svg class="on-list" aria-hidden="true"><use href="#nav-journey"/></svg>
+      <span>Read all</span>
+    </button>
+    <button id="theme" class="tool hint" aria-label="Switch to Dark"><svg aria-hidden="true" class="dark-only"><use href="#sun"/></svg><svg aria-hidden="true" class="light-only"><use href="#moon"/></svg></button>
+    <a href="#home" class="journey-only tool hint" id="journey-close" aria-label="Close journey"><svg aria-hidden="true"><use href="#close"/></svg></a>
+  </header>
+  <main id="stage">
+    <div id="identity">
+      <div id="byline">
+        <h1 id="headline">Injun Lee</h1>
+        <div id="role-line">
+          <p id="role" aria-live="off">Software developer</p>
+          <canvas id="role-art" aria-hidden="true" hidden></canvas>
+          <button id="role-motion" aria-label="Pause rotating roles" hidden></button>
+        </div>
+      </div>
+      <div id="detail-actions" hidden>
+        <button class="button square hint" id="back" aria-label="Back"><svg aria-hidden="true"><use href="#back-icon"/></svg></button>
+        <a href="#projects" class="button square hint" id="all-work" aria-label="All projects"><svg aria-hidden="true"><use href="#nav-projects"/></svg></a>
+      </div>
+    </div>
+    <a id="showcase" hidden tabindex="-1" aria-hidden="true">
+      <canvas width="768" height="768" id="preview-art"></canvas>
+      <span id="preview-title"></span>
+      <span id="preview-type"></span>
+    </a>
+    <section aria-label="Featured projects" aria-roledescription="carousel" id="gallery">
+      <div id="wheel"></div>
+      <div id="rail"><div id="positions" role="group" aria-label="Choose a project"></div></div>
+      <span id="announcement" class="hidden-text" aria-live="polite" aria-atomic="true"></span>
+    </section>
+    <section id="sheet" hidden aria-label="Details">
+      <div class="paper">
+        <button class="button round" id="dismiss" aria-label="Close panel"><svg><use href="#close"/></svg></button>
+        <div id="reader" tabindex="0" role="region" aria-label="Portfolio details"></div>
+      </div>
+    </section>
+    <div id="music-room" role="group" aria-label="Classical music" hidden>
+      <div class="music-stage">
+        <canvas id="music-sand" aria-hidden="true"></canvas>
+        <div id="instruments">
+          <a href="https://www.youtube.com/watch?v=icDGuppXoi0" target="_blank" rel="noopener noreferrer" aria-label="Piano · Erlkönig · Kassia on YouTube (opens in a new tab)" title="Erlkönig · Kassia on YouTube"><svg aria-hidden="true"><use href="#play-piece"/></svg>Piano</a>
+          <a href="https://www.youtube.com/watch?v=Cz1e6jLYVVE" target="_blank" rel="noopener noreferrer" aria-label="Violin · Winter · Ray Chen with the Rockport Chamber Music Festival Orchestra on YouTube (opens in a new tab)" title="Winter · Ray Chen with the Rockport Chamber Music Festival Orchestra on YouTube"><svg aria-hidden="true"><use href="#play-piece"/></svg>Violin</a>
+        </div>
+        <div id="music-player" hidden>
+          <button id="music-toggle"><svg aria-hidden="true"><use href="#pause-piece"/></svg><span>Pause</span></button>
+          <div class="music-track">
+            <div id="track-info" aria-live="polite"><strong></strong><span></span></div>
+            <div class="music-time">
+              <output id="elapsed" aria-live="off">0:00</output>
+              <input id="seek-piece" aria-label="Seek in piece" type="range" min="0" max="1" step="0.1" value="0">
+              <span id="track-duration"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="music-foot">
+        <span>Listen on YouTube ↗</span>
+        <div id="music-sources" hidden>
+          <a id="music-credit" target="_blank" rel="noopener noreferrer"></a>
+        </div>
+        <button id="music-return" hidden><svg aria-hidden="true"><use href="#notes"/></svg>Both instruments</button>
+        <span id="music-error" role="status"></span>
+      </div>
+    </div>
+    <audio id="performance" preload="none"></audio>
+    <section id="timeline" hidden aria-labelledby="journey-heading">
+      <canvas id="art" width="768" height="768" aria-hidden="true"></canvas>
+      <div id="journey-scroll" tabindex="-1" role="region" aria-label="Journey stories">
+        <div class="reader"></div>
+      </div>
+      <div id="map">
+        <nav aria-label="Milestones" id="path">
+          <svg aria-hidden="true" preserveAspectRatio="none"><path id="ridge"/><path class="past" id="trail" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1"/></svg>
+          <ol id="nodes"></ol>
+        </nav>
+        <footer>
+          <span class="journey-cue"><svg class="wide" aria-hidden="true"><use href="#mouse"/></svg><span class="wide">Scroll to explore</span><span class="phone">Swipe to explore</span></span>
+          <div class="position"><span class="count"><span id="counter">01</span><i></i><span id="total"></span></span><button id="next">Next</button></div>
+        </footer>
+      </div>
+      <div class="hidden-text" id="announce" role="status" aria-atomic="true"></div>
+    </section>
+  </main>
+  <div class="cue" aria-hidden="true"><svg><use href="#mouse"/></svg><span>Scroll to explore</span></div>
+  <noscript>Injun Lee is a software developer exploring coding agents, federated learning and language model routing. Contact Injun at 2006ijlee@gmail.com. Turn on JavaScript for the interactive gallery.</noscript>
+</body>
+</html>
