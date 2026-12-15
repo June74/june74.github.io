@@ -21,7 +21,7 @@ const journeyStops = [
   {
     "date":"August 2024", "short":"Auburn", "art":"textbook",
     "title":"Starting at Auburn",
-    "body":"Starting university with the help of AI tools, I quickly became addicted to using them. However, during my first exams, I realized I struggled to fully understand and implement what I should have learned throughout the course. I started controlling my use of AI and redirected it more of as a private tutor, not an answer sheet."
+    "body":"Starting university with the help of AI tools, I quickly became addicted to using them. However, during my first exams, I realized I struggled to fully understand and implement what I should have learned throughout the course. I started limiting my use of AI and treating it as a private tutor, not an answer sheet."
   },
   {
     "date":"May 2026", "short":"Research", "art":"network",
@@ -31,7 +31,7 @@ const journeyStops = [
   {
     "date":"August 2026", "short":"Graduation", "art":"cap",
     "title":"Graduating in two years",
-    "body":"I graduated Auburn University in two years after learning about many different concepts of software engineering. Networks, data science, how software interacts with our hardware, different algorithms and practices, and more precise information into machine learning.",
+    "body":"I graduated from Auburn University in two years. Along the way I studied networks, data science, how software interacts with hardware, algorithms, software engineering practices, and machine learning in more depth.",
     "note":"Computer Science · Dean’s List twice"
   },
   {
@@ -48,8 +48,8 @@ const journeyStops = [
   {
     "date":"September 2026", "short":"Dictation", "art":"wave",
     "title":"Dictation",
-    "body":"Stopping to type felt like a waste of time when I could talk and keep working. I built Dictation so I could click a button, say what I wanted to write, and have the words appear right where I left my cursor.",
-    "source":"https://github.com/June74/wispr_clone", "label":"Dictation on GitHub"
+    "body":"Stopping to type felt like a waste of time when I could talk and keep working. I built Dictation so I could press a shortcut, say what I wanted to write, and have the words appear right where I left my cursor.",
+    "source":"https://github.com/June74/Dictation", "label":"Dictation on GitHub"
   },
   {
     "date":"October 2026", "short":"Systems", "art":"system",
@@ -71,6 +71,6 @@ const journeyStops = [
   {
     "date":"December 2026", "short":"Dokkaebi", "art":"village",
     "title":"Dokkaebi",
-    "body":"I turned my October plans into Dokkaebi, an interactive prototype for managing coding agents. With sample sessions, I can review code, queue feedback, and switch between agents without losing my place. Five years in, I’m building the tool I wanted for myself."
+    "body":"I turned my October plans into Dokkaebi, a desktop workbench for coding agents built on a VS Code fork. I also made an interactive prototype with sample sessions, where I can review code, queue feedback, and switch between agents without losing my place. Five years in, I’m building the tool I wanted for myself."
   }
 ];

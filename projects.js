@@ -21,15 +21,16 @@ const projects = [
     ]
   },
   {
-    id: 'dokkaebi', name: 'Dokkaebi', kind: 'Interactive prototype', shape: 'village',
+    id: 'dokkaebi', name: 'Dokkaebi', kind: 'Desktop workbench', shape: 'village',
     group: 'Featured', focus: 'AI workspace',
     summary: 'An IDE and harness for coding agents',
     question: 'What if I could design a system, build it with agents, and review the code in one place?',
-    topics: 'Agent workflows · JavaScript · CSS',
+    topics: 'TypeScript · Node.js · SQLite · Electron',
     sections: [
       ['Where I’m starting', [
         'I’m building Dokkaebi as an IDE and an agent harness. Over time, I want it to support my whole workflow, from sketching out a system and creating specialized agents to running security checks on the code they write.',
-        'The interactive prototype uses sample sessions so I can try out what happens when several agents need me at once.'
+        'The app is a VS Code fork with three extensions of my own, for agent sessions, pull-request review and dictation. Behind them, a TypeScript service inside WSL runs the agents, checks their permissions and saves each session in SQLite.',
+        'I also keep an interactive prototype with sample sessions, where I try out what happens when several agents need me at once. The examples below come from that prototype.'
       ]],
       ['Picking up where I left off', [
         'I’m halfway through a code review, typing a comment, when another agent asks to run a test. I can open the Decisions inbox, check the command and the project it belongs to, then approve or deny it. I land back on the same line with my draft and cursor right where I left them.'
@@ -46,13 +47,13 @@ const projects = [
   {
     id: 'dictation', name: 'Dictation', kind: 'Windows app', shape: 'wave',
     group: 'Featured', focus: 'Voice input',
-    repo: 'https://github.com/June74/wispr_clone',
+    repo: 'https://github.com/June74/Dictation',
     summary: 'Turning speech into text with a keyboard shortcut',
     question: 'Why waste attention typing when you can talk it out?',
     topics: 'Python · Speech recognition · Windows',
     sections: [
       ['A shortcut for speech', [
-        'Inspired by Wispr Flow, I built a Windows app that lets me dictate into the text field I’m already using. A keyboard shortcut starts recording. The app trims silence, sends speech to a local model for transcription, and can clean up the wording with a local or hosted model.'
+        'Inspired by Wispr Flow, I built a Windows app that lets me dictate into the text field I’m already using. A keyboard shortcut starts recording. The app trims silence, sends the speech to a hosted Whisper model for transcription, and can clean up the wording with a local or hosted model.'
       ]],
       ['My first real project', [
         'Dictation was the first app I planned inch by inch, from the moment I pressed the shortcut to the moment the words appeared at my cursor. I worked through that plan one small step at a time until I had a finished app I could use.'
@@ -103,8 +104,10 @@ const projects = [
       ['Why I deleted it', [
         'I knew which weights I’d picked, but I couldn’t trace a single prompt through the code and explain why the router chose one model over another. I deleted the project.'
       ]],
-      ['If I rebuilt it', [
-        'I’d start with one prompt and work out the scores by hand. I’d use Models.dev for pricing, check coding results against Aider’s Polyglot benchmark, and measure latency on my own prompts. Then I’d make the router show me how it reached each decision.'
+      ['Starting again with evidence', [
+        'My second attempt started with a benchmark. I ran 300 prompts through 54 combinations of model and effort setting, then graded all 16,200 answers.',
+        'From those grades and list prices, I built a table that picks the cheapest setting to meet a chosen pass rate for each type of prompt and difficulty.',
+        'Then I expanded the set to 464 questions and tested the approach on questions the table hadn’t seen. Always using one well-chosen model scored higher than the detailed table without costing more. My router looked better on the prompts it was built from than it really was.'
       ]]
     ]
   },
