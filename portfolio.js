@@ -270,7 +270,7 @@ $('copy-mail').onclick=async()=>{
 };
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#commands'))contact(false)});
 const profile={
-  about:{title:'About me',intro:'I’m Injun Lee, an aspiring software engineer.',text:[
+  about:{title:'About me',intro:'I’m Injun Lee, a software engineer.',text:[
     'I enjoy daydreaming and brainstorming ideas. Software engineering is attractive as it lets me bring these ideas into reality.',
     'I also enjoy reading books, taking walks, and listening to classical music.',
     'Here are two of my favorite classical music pieces.'
@@ -309,6 +309,11 @@ function buildProfile(id) {
   }
   const links=make('div','section-links');
   for(const [key,val] of Object.entries(profile))if(key!==id)links.append(link(key,val.title));
+  if(id==='about'){
+    const resume=make('a','button','Resume (PDF)');
+    resume.href='Injun-Lee-Resume.pdf';resume.target='_blank';resume.rel='noopener';
+    links.prepend(resume);
+  }
   content.append(links);
   return content;
 }

@@ -99,7 +99,7 @@ h1,h2{font:400 clamp(3.5rem,min(5.5vw,9.6svh),6.8rem)/1.09 var(--serif);letter-s
 #detail-actions{gap:clamp(.72rem,1.05vw,1.4rem);margin-top:clamp(2.3rem,5.7svh,4.6rem)}
 #links{position:absolute;right:0;top:calc(100% + .6rem);width:14rem;padding:.7rem;
   box-shadow:0 10px 38px -12px var(--shade);border-radius:1.2rem;background:var(--bg);border:1px solid var(--stroke);
-  justify-content:center;gap:.12rem .8rem;flex-wrap:wrap;animation:rise .28s var(--ease) both}
+  justify-content:center;gap:.12rem .4rem;flex-wrap:wrap;animation:rise .28s var(--ease) both}
 #links a,#links button{animation:pop .4s var(--ease) backwards}
 #links button{animation-delay:.055s}
 #links a:last-of-type{animation-delay:.11s}
