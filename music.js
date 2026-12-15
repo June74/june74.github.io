@@ -2,7 +2,10 @@
 
 function createMusicRoom(){
   const tracks=[
-    {title:'Erlkönig',composer:'Franz Schubert',file:'erlkonig',source:'https://www.youtube.com/watch?v=icDGuppXoi0',credit:'Piano by Kassia'},
+    {title:'Erlkönig',composer:'Schubert, arr. Liszt',file:'erlkonig-quendel',
+      source:'https://www.classicals.de/schubert-erlkoenig',
+      credit:'Recording by Gregor Quendel, Classicals.de',
+      license:'CC BY-NC 4.0',terms:'https://creativecommons.org/licenses/by-nc/4.0/'},
     {title:'Winter',composer:'Antonio Vivaldi',file:'winter-harrison',
       source:'https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga',
       credit:'John Harrison with the Wichita State University Chamber Players',
