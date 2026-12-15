@@ -2,14 +2,16 @@
 
 function createMusicRoom(){
   const tracks=[
-    {title:'Erlkönig',composer:'Franz Schubert',file:'erlkonig',video:'icDGuppXoi0',credit:'Piano by Kassia'},
-    {title:'Winter',composer:'Antonio Vivaldi',file:'winter',video:'Cz1e6jLYVVE',
-      credit:'Ray Chen with the Rockport Chamber Music Festival Orchestra'}
+    {title:'Erlkönig',composer:'Franz Schubert',file:'erlkonig',source:'https://www.youtube.com/watch?v=icDGuppXoi0',credit:'Piano by Kassia'},
+    {title:'Winter',composer:'Antonio Vivaldi',file:'winter-harrison',
+      source:'https://commons.wikimedia.org/wiki/File:Vivaldi_-_Four_Seasons_4_Winter_mvt_1_Allegro_non_molto_-_John_Harrison_violin.oga',
+      credit:'John Harrison with the Wichita State University Chamber Players',
+      license:'CC BY-SA 4.0',terms:'https://creativecommons.org/licenses/by-sa/4.0/'}
   ];
   const room=$('music-room'),canvas=$('music-sand'),ctx=canvas.getContext('2d');
   const choices=$('instruments'),buttons=Array.from(choices.children),player=$('music-player');
   const audio=$('performance'),toggle=$('music-toggle'),back=$('music-return'),seek=$('seek-piece');
-  const info=$('track-info'),error=$('music-error'),credit=$('music-credit');
+  const info=$('track-info'),error=$('music-error'),credit=$('music-credit'),license=$('music-license');
   const fields=instrumentFields();
   let active=-1,progress=0,goal=0,hover=-1,frame=0,lastTime=0,level=null;
   let localURL=null,seeking=null;
@@ -176,8 +178,10 @@ function createMusicRoom(){
     info.firstElementChild.textContent=track.title;
     info.lastElementChild.textContent=track.composer;
     credit.textContent=track.credit;
-    credit.title='View the original performance on YouTube';
-    credit.href='https://www.youtube.com/watch?v='+track.video;
+    credit.title='View the original recording';
+    credit.href=track.source;
+    license.hidden=!track.license;
+    if(track.license){license.textContent=track.license;license.href=track.terms}
     $('music-sources').hidden=false;
     audio.src='assets/'+track.file+'.m4a';
     play();updateButton();updateTime();

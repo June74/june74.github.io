@@ -36,9 +36,9 @@
 #music-room #music-return svg{width:1.12rem;height:1.12rem;margin:0}
 #music-room #music-return:is(:hover,:focus-visible){color:var(--ink);background:var(--hover)}
 #music-sources{display:grid;justify-items:center;font-size:.875rem;line-height:1.5;color:var(--quiet);text-align:center;text-wrap:balance}
-#music-credit{padding:.3rem .6rem .45rem;max-width:52ch;text-decoration:underline;text-underline-offset:.26em;
+#music-sources a{padding:.3rem .6rem .45rem;max-width:52ch;text-decoration:underline;text-underline-offset:.26em;
   text-decoration-color:var(--stroke);transition:color .2s,text-decoration-color .2s}
-#music-credit:is(:hover,:focus-visible){color:var(--ink);text-decoration-color:currentColor}
+#music-sources a:is(:hover,:focus-visible){color:var(--ink);text-decoration-color:currentColor}
 #music-error{text-align:center}
 @media(max-height:650px) and (min-width:801px){
   #music-room{width:min(43vw,70svh);top:45%}

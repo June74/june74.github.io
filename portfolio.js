@@ -273,7 +273,7 @@ const profile={
   about:{title:'About me',intro:'I’m Injun Lee, an aspiring software engineer.',text:[
     'I enjoy daydreaming and brainstorming ideas. Software engineering is attractive as it lets me bring these ideas into reality.',
     'I also enjoy reading books, taking walks, and listening to classical music.',
-    'Here are two of my favorite classical music pieces, played by Kassia and Ray Chen.'
+    'Here are two of my favorite classical music pieces.'
   ]},
   skills:{title:'Skills',items:[
     ['AI agents','MCP servers and gateways, multi-agent orchestration, agent skill design','doze'],
