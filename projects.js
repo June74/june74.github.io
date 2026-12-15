@@ -112,7 +112,7 @@ const projects = [
     ]
   },
   {
-    id: 'sbsd', name: 'SBSD', kind: 'Research experiment', shape: 'network',
+    id: 'sbsd', name: 'SDBD', kind: 'Research experiment', shape: 'network',
     group: 'Experiments & concepts', focus: 'Federated learning',
     summary: 'Testing a way to spot unreliable model updates',
     question: 'How much should a shared model trust each device that trains it?',
@@ -123,14 +123,14 @@ const projects = [
         'That creates a blind spot. If a device sends an update pointing in the wrong direction, how can the server tell it apart from a useful update trained on unusual data?'
       ]],
       ['My approach', [
-        'For my first research paper, I tried an approach I called Statistical Distribution-Based Byzantine Detection (SBSD). In each training round, I measured the size of each device’s update, how its values were distributed, and how closely its direction matched the group.',
+        'For my first research paper, I tried an approach I called Statistical Distribution-Based Byzantine Detection (SDBD). In each training round, I measured the size of each device’s update, how its values were distributed, and how closely its direction matched the group.',
         'I used the median and median absolute deviation to measure how unusual each update looked. I converted those differences into trust scores, then gave higher-scoring updates more weight when combining the models.'
       ]],
       ['One of five runs', [
-        'I gave each device a similar mix of handwritten digits from MNIST. In this run, 20% of the devices reversed the direction of their updates. SBSD beat standard averaging, but the coordinate-wise median did a little better.'
-      ], {caption:'MNIST · Test accuracy in one run', rows:[['FedAvg','86.00%'],['Krum','87.03%'],['SBSD','89.19%'],['Coordinate-wise median','89.65%']]}],
+        'I gave each device a similar mix of handwritten digits from MNIST. In this run, 20% of the devices reversed the direction of their updates. SDBD beat standard averaging, but the coordinate-wise median did a little better.'
+      ], {caption:'MNIST · Test accuracy in one run', rows:[['FedAvg','86.00%'],['Krum','87.03%'],['SDBD','89.19%'],['Coordinate-wise median','89.65%']]}],
       ['Why I deleted it', [
-        'At the time, I thought I’d failed. I couldn’t show that SBSD consistently outperformed existing methods, and I’d only run the experiment five times on my own computer. That was too little evidence to draw a broader conclusion, so I deleted the project.',
+        'At the time, I thought I’d failed. I couldn’t show that SDBD consistently outperformed existing methods, and I’d only run the experiment five times on my own computer. That was too little evidence to draw a broader conclusion, so I deleted the project.',
         'I later realized I’d been judging my paper by the highest number in the table. A research paper can contribute a different way to approach a problem, even when an existing method comes out ahead. What matters is explaining what I tried, what I found, and where the evidence runs out.'
       ]]
     ]
